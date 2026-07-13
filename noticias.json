@@ -1,0 +1,25 @@
+{
+  "version": "1.0",
+  "noticias": [
+    {
+      "id": "001",
+      "titulo": "Bienvenido a MigraineFlow",
+      "subtitulo": "Gracias por ser de los primeros",
+      "cuerpo": "MigraineFlow está en desarrollo activo. Tu feedback es muy valioso para nosotros. Si encuentras algo que no funciona o tienes sugerencias, escríbenos.",
+      "fecha": "2026-07-13",
+      "tipo": "app",
+      "activa": true,
+      "url": null
+    },
+    {
+      "id": "002",
+      "titulo": "Nueva fase en desarrollo",
+      "subtitulo": "Informe PDF para neurólogo",
+      "cuerpo": "Estamos trabajando en la generación de informes PDF profesionales que podrás compartir directamente con tu médico o neurólogo. Próximamente disponible.",
+      "fecha": "2026-07-13",
+      "tipo": "novedad",
+      "activa": false,
+      "url": null
+    }
+  ]
+}
